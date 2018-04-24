@@ -42,3 +42,35 @@ Senior Java Developers
 
 ## Use Case diagram
 ![Use Case diagram](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/UseCaseKuchyne.png)
+
+## Class diagram
+### Package logika
+![Package logika](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/logikaClassDiagram.png)
+
+### Package UI
+![Package UI](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/uiClassDiagram.png)
+
+### Package util
+![Package util](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/dbUtilClassDiagram.png)
+
+## Struktura databáze
+![Struktura databáze](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/diagramDatabaze.png)
+
+## Návrh uživatelského rozhraní
+### Stránka s recepty
+![Recepty](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/recepty.png)
+
+### Stránka s potravinami
+![Potraviny](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/recepty.png)
+
+### Stránka s kalkulací jídel
+![Kalkulace](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/jidla.png)
+
+### Stránka pro přidávání
+![Přidání](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/pridej.png)
+
+### Stránka pro úpravy
+![Úprava](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/uprav.png)
+
+### Stranka pro odebírání
+![Odebrání](https://github.com/petrpanek/VedeniKuchyne/blob/master/docpics/smaz.png)
