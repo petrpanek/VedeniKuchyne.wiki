@@ -12,7 +12,7 @@ Senior Java Developers
 
 ## Seznam úkolů
 * vytvoření UseCase modelu ---> Tibor Vondrášek/Marek Pospíšil/Petr Pánek
-* vytvoření ClassDiagramu ---> Petr Pánek
+* vytvoření ClassDiagramu ---> Petr Pánek
 * návrh databáze ---> Štěpán Bartoš
 * návrh uživatelského prostředí ---> Petr Pánek/Tibor Vondrášek/Marek Pospíšil
 * vytvoření databáze ---> Štěpán Bartoš
